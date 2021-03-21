@@ -16,15 +16,16 @@ Planen von Sprints und Releases
 Erstellen Dokumentation
 Benutzer, System, Projekt
 
+# Arten
 Sudoku (9×9-Gitter, Ziffern 1 bis 9, Einheit, Zeile, Spalte, Block, 3×3-Unterquadrat, Genau einmal jede Ziffer in jeder Einheit)
 Multi-Sudoku
 Freiform-Sudoku
 
-Lösungsmethoden
+# Lösungsmethoden
 * Sichten von Ziffern
 * Durchzählen in Einheiten
 * Eliminierung
-*  Twin-Methode
+* Twin-Methode
 *  Methode des nackten Triples
 *  „Schwertfisch“
 *  X-Wing-Methode
