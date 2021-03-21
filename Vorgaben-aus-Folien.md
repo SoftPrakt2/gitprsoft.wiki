@@ -58,4 +58,4 @@ Java
 GUI (Swing, JavaFX, …)
 Optional
 Web-basierte Lösung
-Mobile Lösung (bei ausreichenden Vorkenntnissen)![] <img height='25px' src='https://orf.at/mojo/1_4_1/storyserver//news/news/images/target_news.svg' > </img>
+Mobile Lösung (bei ausreichenden Vorkenntnissen)![] <img height='25px' src='https://wetter.orf.at/static/wetter/3_0/images/icons/day/svg/100000.svg' > </img>
