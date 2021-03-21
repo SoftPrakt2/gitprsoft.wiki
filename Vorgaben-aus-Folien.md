@@ -53,3 +53,9 @@ Darstellung Sudoku
 * Regulär
 * Samurai (Multi)
 * Freiform
+### Technologie
+Java
+GUI (Swing, JavaFX, …)
+Optional
+Web-basierte Lösung
+Mobile Lösung (bei ausreichenden Vorkenntnissen)![](https://orf.at/mojo/1_4_1/storyserver//news/news/images/target_news.svg)
