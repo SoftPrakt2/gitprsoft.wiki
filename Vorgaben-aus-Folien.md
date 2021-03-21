@@ -58,4 +58,4 @@ Java
 GUI (Swing, JavaFX, …)
 Optional
 Web-basierte Lösung
-Mobile Lösung (bei ausreichenden Vorkenntnissen)![] <img> https://orf.at/mojo/1_4_1/storyserver//news/news/images/target_news.svg) </img>
+Mobile Lösung (bei ausreichenden Vorkenntnissen)![] <img src='https://orf.at/mojo/1_4_1/storyserver//news/news/images/target_news.svg' > </img>
