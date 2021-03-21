@@ -37,23 +37,19 @@ Freiform-Sudoku
 # Funktionale Anforderungen
 ### GUI
 Darstellung Sudoku
-
 ### Sudoku erstellen
 * Manuel
 * Einlesen
-
-# Sudoku lösen
+### Sudoku lösen
 * Manuell / Automatisch
 * Konflikte anzeigen
 * Hinweis zu nächstem Lösungsschritt
-
-# Lesen/Speichern
+### Lesen/Speichern
 * Übersicht
 * (un)gelöste Sudokus
 * Schwierigkeitsstufen
 * Lösungsdauer
-
-# Arten
+### Arten
 * Regulär
 * Samurai (Multi)
 * Freiform
